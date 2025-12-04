@@ -13,11 +13,14 @@
 ### 1) Create and activate virtual environment
 ```powershell
 python -m venv .venv
+
 .\.venv\Scripts\activate
 ```
 
 ### 2) Install dependencies
 ```powershell
+pip install torch==2.9.1+cu126 torchvision==0.24.1+cu126 torchaudio==2.9.1 --index-url https://download.pytorch.org/whl/cu126
+
 pip install -r requirements.txt
 ```
 
